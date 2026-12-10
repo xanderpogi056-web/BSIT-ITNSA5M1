@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BSIT-ITNSA5M1 | Web Deployment Demo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <span class="brand">BSIT-ITNSA5M1</span>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#modules">Modules</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="badge">GitHub + Vercel Deployment</p>
+      <h1>Welcome to BSIT-ITNSA5M1</h1>
+      <p class="subtitle">
+        This starter site is ready to upload to GitHub and deploy automatically on Vercel.
+      </p>
+      <button id="demo-btn" class="btn" type="button">Test Interactive Script</button>
+      <p id="status-message" class="status-text" aria-live="polite">
+        Ready for deployment.
+      </p>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About This Project</h2>
+      <p>
+        Built with standard HTML, CSS, and JavaScript using relative asset paths so styles and
+        scripts load properly on Vercel.
+      </p>
+    </section>
+
+    <section id="modules" class="grid">
+      <article class="card">
+        <h3>HTML Structure</h3>
+        <p>Semantic layout starting from <code>index.html</code> at the project root.</p>
+      </article>
+      <article class="card">
+        <h3>Relative CSS</h3>
+        <p>Loaded via <code>css/style.css</code> instead of local computer drive paths.</p>
+      </article>
+      <article class="card">
+        <h3>Client JS</h3>
+        <p>Loaded via <code>js/script.js</code> for simple browser interactivity.</p>
+      </article>
+    </section>
+
+    <section id="status" class="card">
+      <h2>Deployment Checklist</h2>
+      <ul class="checklist">
+        <li>Upload <code>index.html</code>, <code>css/style.css</code>, and <code>js/script.js</code> to GitHub</li>
+        <li>Import <code>BSIT-ITNSA5M1</code> into Vercel</li>
+        <li>Open your live <code>.vercel.app</code> URL and test the button</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>BSIT-ITNSA5M1 &bull; Deployed via GitHub &amp; Vercel</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
